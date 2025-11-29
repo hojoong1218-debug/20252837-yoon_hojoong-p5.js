@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>숭실대학교 P5.js 과제 제출 페이지</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* 카드의 시각적 효과 및 미제출 스타일 */
+        .assignment-card {
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+            height: 100%;
+        }
+        .assignment-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        .missing-card {
+            opacity: 0.6; /* 미제출 카드는 약간 흐릿하게 표시 */
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-5">
+        <header class="text-center mb-5 p-4 bg-light rounded-3">
+            <h1 class="display-5 fw-bold">P5.js 작품 제출 목록</h1>
+            <p class="lead">2025학년도 1학기 | 자유전공학부 [20252837 윤호중]</p>
+        </header>
+        
+        <main class="row">
+            <div class="col-md-6 col-lg-3 d-flex">
+                <div class="card assignment-card">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-primary">과제 1</h5>
+                        <h6 class="card-subtitle mb-2 text-muted">[가로등 아래 고양이]</h6>
+                        <p class="card-text flex-grow-1">P5.js를 활용한 첫 번째 작품입니다.</p>
+                        <a href="assignment1/index.html" class="btn btn-outline-primary mt-auto" target="_blank">작품 실행</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3 d-flex">
+                <div class="card assignment-card">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-danger">과제 4</h5>
+                        <h6 class="card-subtitle mb-2 text-muted">[가로등 아래 고양이 애니메이션]</h6>
+                        <p class="card-text flex-grow-1">마지막 과제 작품입니다.</p>
+                        <a href="assignment4/index.html" class="btn btn-outline-danger mt-auto" target="_blank">작품 실행</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-3 d-flex">
+                <div class="card assignment-card missing-card">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-success">과제 2</h5>
+                        <h6 class="card-subtitle mb-2 text-muted">(미제출)</h6>
+                        <p class="card-text flex-grow-1">P5.js 작품 목록 중 두 번째입니다.</p>
+                        <button type="button" class="btn btn-secondary mt-auto" disabled>미제출</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-3 d-flex">
+                <div class="card assignment-card missing-card">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-warning">과제 3</h5>
+                        <h6 class="card-subtitle mb-2 text-muted">(미제출)</h6>
+                        <p class="card-text flex-grow-1">P5.js 작품 목록 중 세 번째입니다.</p>
+                        <button type="button" class="btn btn-secondary mt-auto" disabled>미제출</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <footer class="text-center mt-5 pt-3 border-top text-muted">
+            <p>&copy; 2025 Made for SSU Submission</p>
+        </footer>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
